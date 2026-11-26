@@ -1,0 +1,31 @@
+# Build output
+/build/
+/dist/
+/out/
+*.zip
+
+# Compiled
+*.class
+bin/
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Ghidra
+*.rep/
+*.gpr
+*.lock
+ghidra_scripts/*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db

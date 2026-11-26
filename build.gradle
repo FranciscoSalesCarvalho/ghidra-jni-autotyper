@@ -1,0 +1,14 @@
+// Standard Ghidra extension build:
+//   gradle -PGHIDRA_INSTALL_DIR=/path/to/ghidra_12.2_PUBLIC
+// (Ghidra 12.2 wants Gradle >= 9.1 and JDK 25.) Output: dist/ghidra_<ver>_PUBLIC_<date>_JniAutoTyper.zip
+def ghidraInstallDir
+if (System.env.GHIDRA_INSTALL_DIR) {
+	ghidraInstallDir = System.env.GHIDRA_INSTALL_DIR
+}
+else if (project.hasProperty("GHIDRA_INSTALL_DIR")) {
+	ghidraInstallDir = project.getProperty("GHIDRA_INSTALL_DIR")
+}
+else {
+	throw new GradleException("GHIDRA_INSTALL_DIR is not defined!")
+}
+apply from: new File(ghidraInstallDir).getCanonicalPath() + "/support/buildExtension.gradle"

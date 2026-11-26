@@ -1,0 +1,13 @@
+ghidra-jni-autotyper
+Copyright 2026 Francisco Sales
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The file src/main/resources/jniautotyper/jni_android.h describes the public
+Java Native Interface (JNI) function tables (JNINativeInterface_ /
+JNIInvokeInterface_) and primitive type names. These are part of the public
+JNI specification published by Oracle/OpenJDK and are included here only to let
+Ghidra type native code against that interface.
+
+Inspired by Ayrx's JNIAnalyzer (https://github.com/Ayrx/JNIAnalyzer).
+Built for Ghidra (https://github.com/NationalSecurityAgency/ghidra).
