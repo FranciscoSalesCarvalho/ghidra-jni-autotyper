@@ -2,6 +2,13 @@
 
 A Ghidra 12.2 analyzer that auto-types Android JNI native libraries. Import a `.so` and it comes out typed, reading the Java signatures straight from the APK's DEX — no JADX, no manual `.gdt` loading.
 
+## See it in action
+
+The same function before and after the analyzer runs — signature, parameter
+types and a plate comment with the Java prototype, all applied automatically.
+
+![Before and after: JNI Auto Typer](docs/jni-before-after-annotated.png)
+
 An auto-analysis pass for Android native libraries. Import a `.so` and it comes out typed:
 
 - **JNI types** (`JNIEnv`, `JavaVM`, `jobject`… in `/JNI`) are created inside the program from an embedded header. Nothing has to be loaded in the Data Type Manager.
